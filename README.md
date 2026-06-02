@@ -3,9 +3,9 @@
 I'm Sofea, a self-taught developer based in KL, Malaysia.
 
 My background was Mechanical Engineering and I discovered my passion for programming after always wanting to see the algorithm/pattern behind things, and feeling smart in my coding classes. It is the only time I feel logical. ✨ I love using my creativity to connect people. Being self-taught was challenging, but I'm motivated by the excitement of learning new things and overcoming unfamiliar challenges. 
-
-You may delve into my [gist](https://gist.github.com/aneissofea) as my code snippets might help you see what I practice/do for fun. 
 <!--
+You may delve into my [gist](https://gist.github.com/aneissofea) as my code snippets might help you see what I practice/do for fun. 
+
 **aneissofea/aneissofea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
